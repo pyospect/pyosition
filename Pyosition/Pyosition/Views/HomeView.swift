@@ -269,12 +269,7 @@ struct StatusGridCard: View {
     }
     
     private var statusText: String {
-        let value = status.statusValue
-        if value > 0 {
-            return "+\(value)"
-        } else {
-            return "\(value)"
-        }
+        StatusScale.signedLabel(status.statusValue)
     }
     
     private var statusColor: Color {

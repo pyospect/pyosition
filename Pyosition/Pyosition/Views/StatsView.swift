@@ -219,7 +219,7 @@ struct HistorySection: View {
         
         for status in recentStatuses {
             if let module = dataStore.modules.first(where: { $0.id == status.moduleId }) {
-                let valueText = status.statusValue > 0 ? "+\(status.statusValue)" : "\(status.statusValue)"
+                let valueText = StatusScale.signedLabel(status.statusValue)
                 activities.append((
                     status.createdAt,
                     "상태 기록",

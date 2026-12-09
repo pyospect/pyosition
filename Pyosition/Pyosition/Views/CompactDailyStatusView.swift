@@ -289,13 +289,7 @@ struct CompactModuleEntry: View {
     }
     
     private var statusText: String {
-        if statusValue > 0 {
-            return "+\(statusValue)"
-        } else if statusValue == 0 {
-            return "0"
-        } else {
-            return "\(statusValue)"
-        }
+        StatusScale.signedLabel(statusValue)
     }
     
     private var statusColor: Color {

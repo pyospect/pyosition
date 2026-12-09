@@ -2,6 +2,11 @@ import SwiftUI
 
 // Raw scores and averages intentionally use different color scales.
 enum StatusScale {
+    /// A signed label for a recorded or in-progress daily score.
+    static func signedLabel(_ value: Int) -> String {
+        value > 0 ? "+\(value)" : "\(value)"
+    }
+
     static func rawColor(_ value: Int) -> Color {
         switch value {
         case 2: return .green
