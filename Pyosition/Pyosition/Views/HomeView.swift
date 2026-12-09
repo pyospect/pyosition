@@ -116,13 +116,7 @@ struct HomeView: View {
     }
     
     private func importanceColor(_ value: Int) -> Color {
-        switch value {
-        case 3: return .orange
-        case 2: return .green
-        case 1: return .mint
-        case 0: return .gray
-        default: return .gray
-        }
+        ImportanceScale.color(value)
     }
     
     // MARK: - Focus Modules Grid Section
@@ -284,14 +278,7 @@ struct StatusGridCard: View {
     }
     
     private var statusColor: Color {
-        switch status.statusValue {
-        case 2: return .green
-        case 1: return .green.opacity(0.6)
-        case 0: return .gray
-        case -1: return .orange
-        case -2: return .red
-        default: return .gray
-        }
+        StatusScale.rawColor(status.statusValue)
     }
 }
 

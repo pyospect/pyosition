@@ -11,8 +11,10 @@
 		0228B9F43B2C96FBD7F21528 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F0C158DEF33AAE517A7EB /* StatsView.swift */; };
 		1A6DE16C928D64631F5CA762 /* WeeklyImportanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D3F1D8A07D2D5CDED143A9 /* WeeklyImportanceView.swift */; };
 		21B2CA4AB357D4B87F1D6D34 /* MoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52AE37B58C692EE903F77C3A /* MoreView.swift */; };
+		23583D5AFFDBE2E3F61A00BB /* RatingScales.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2ECB72C189763FC5A24696E /* RatingScales.swift */; };
 		28088B476490289BCEDC16C2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EB7CB01C4D574A1D4423F10F /* Assets.xcassets */; };
 		2D90B9ECCB44ED095584C203 /* PlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6DB93361C907FA0E4E0B5A8 /* PlanView.swift */; };
+		7172046291D3BCB43F03FE48 /* GuideViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45DC74B4EF5D38CA893CDB21 /* GuideViews.swift */; };
 		763F662A7C1B900DD636D614 /* DataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0CD0C50A7303ED1E0C4B710 /* DataStore.swift */; };
 		7C80E314C738E52904E79D91 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20B11CC45BC6E66FABB1FBAF /* HomeView.swift */; };
 		851C17667F80E2A00DB6595A /* DailyStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72875BB2325EA5D78204A187 /* DailyStatus.swift */; };
@@ -33,6 +35,7 @@
 		30D3F1D8A07D2D5CDED143A9 /* WeeklyImportanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyImportanceView.swift; sourceTree = "<group>"; };
 		390F0C158DEF33AAE517A7EB /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
 		3FC045BE43C42C38C9B327B6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		45DC74B4EF5D38CA893CDB21 /* GuideViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideViews.swift; sourceTree = "<group>"; };
 		4977FC8317449471E1691DD0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		52AE37B58C692EE903F77C3A /* MoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreView.swift; sourceTree = "<group>"; };
 		56B767A310514E3CF0C14525 /* VersionLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VersionLog.swift; sourceTree = "<group>"; };
@@ -40,6 +43,7 @@
 		72875BB2325EA5D78204A187 /* DailyStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyStatus.swift; sourceTree = "<group>"; };
 		BA8266379A11A0902C635F81 /* Module.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Module.swift; sourceTree = "<group>"; };
 		D0CD0C50A7303ED1E0C4B710 /* DataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStore.swift; sourceTree = "<group>"; };
+		E2ECB72C189763FC5A24696E /* RatingScales.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingScales.swift; sourceTree = "<group>"; };
 		E6DB93361C907FA0E4E0B5A8 /* PlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanView.swift; sourceTree = "<group>"; };
 		EB7CB01C4D574A1D4423F10F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -90,10 +94,12 @@
 			isa = PBXGroup;
 			children = (
 				261C6387C8AA94F46A7E4CF8 /* CompactDailyStatusView.swift */,
+				45DC74B4EF5D38CA893CDB21 /* GuideViews.swift */,
 				20B11CC45BC6E66FABB1FBAF /* HomeView.swift */,
 				52AE37B58C692EE903F77C3A /* MoreView.swift */,
 				078C2D3DBA784875023424DB /* OnboardingView.swift */,
 				E6DB93361C907FA0E4E0B5A8 /* PlanView.swift */,
+				E2ECB72C189763FC5A24696E /* RatingScales.swift */,
 				390F0C158DEF33AAE517A7EB /* StatsView.swift */,
 				30D3F1D8A07D2D5CDED143A9 /* WeeklyImportanceView.swift */,
 			);
@@ -183,12 +189,14 @@
 				F05826602255C8F77612A75E /* ContentView.swift in Sources */,
 				851C17667F80E2A00DB6595A /* DailyStatus.swift in Sources */,
 				763F662A7C1B900DD636D614 /* DataStore.swift in Sources */,
+				7172046291D3BCB43F03FE48 /* GuideViews.swift in Sources */,
 				7C80E314C738E52904E79D91 /* HomeView.swift in Sources */,
 				00FC485743F7E3F5728FBB9C /* Module.swift in Sources */,
 				21B2CA4AB357D4B87F1D6D34 /* MoreView.swift in Sources */,
 				BB60DCD43F0E37D20E2A2595 /* OnboardingView.swift in Sources */,
 				2D90B9ECCB44ED095584C203 /* PlanView.swift in Sources */,
 				BD503496140851CF12F628F1 /* PyositionApp.swift in Sources */,
+				23583D5AFFDBE2E3F61A00BB /* RatingScales.swift in Sources */,
 				0228B9F43B2C96FBD7F21528 /* StatsView.swift in Sources */,
 				FAF8E5D524F5A8DA2212D8A8 /* VersionLog.swift in Sources */,
 				FAC74B5307E837255B013ED4 /* WeeklyImportance.swift in Sources */,
