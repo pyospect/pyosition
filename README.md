@@ -146,3 +146,13 @@ pyospect
 ---
 
 **Pyosition** - 삶을 통제 가능한 시스템으로
+
+## 색상 척도 회귀 검사
+
+macOS에서 일일 상태, 평균 상태, 주간 중요도의 기존 색상과 경계를 확인합니다.
+
+```sh
+bin=$(mktemp)
+swiftc Pyosition/Pyosition/Views/RatingScales.swift tests/RatingScalesChecks.swift -o "$bin" && "$bin"
+rm -f "$bin"
+```

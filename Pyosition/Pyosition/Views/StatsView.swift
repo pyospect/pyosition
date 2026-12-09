@@ -121,13 +121,7 @@ struct WeeklyModuleCard: View {
     }
     
     private var averageColor: Color {
-        switch average {
-        case 1.5...2.0: return .green
-        case 0.5..<1.5: return .mint
-        case -0.5..<0.5: return .gray
-        case -1.5..<(-0.5): return .orange
-        default: return .red
-        }
+        StatusScale.averageColor(average)
     }
 }
 
@@ -207,13 +201,7 @@ struct QuarterlyModuleCard: View {
     }
     
     private var averageColor: Color {
-        switch average {
-        case 1.5...2.0: return .green
-        case 0.5..<1.5: return .mint
-        case -0.5..<0.5: return .gray
-        case -1.5..<(-0.5): return .orange
-        default: return .red
-        }
+        StatusScale.averageColor(average)
     }
 }
 
