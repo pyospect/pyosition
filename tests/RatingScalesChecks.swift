@@ -3,6 +3,11 @@ import SwiftUI
 @main
 struct RatingScalesChecks {
     static func main() {
+        for (score, text) in [(Int.min, String(Int.min)), (-2, "-2"), (-1, "-1"), (0, "0"),
+                              (1, "+1"), (2, "+2"), (Int.max, "+\(Int.max)")] {
+            precondition(StatusScale.signedLabel(score) == text)
+        }
+
         precondition(StatusScale.rawColor(-2) == .red)
         precondition(StatusScale.rawColor(-1) == .orange)
         precondition(StatusScale.rawColor(0) == .gray)
