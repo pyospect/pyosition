@@ -153,6 +153,31 @@ struct MoreView: View {
     }
 }
 
+// MARK: - Shared module form fields
+
+private struct ModuleDetailsFields: View {
+    @Binding var name: String
+    let icon: String
+    @Binding var policy: InterpretationPolicy
+
+    var body: some View {
+        TextField("모듈 이름", text: $name)
+
+        HStack {
+            Text("아이콘")
+            Spacer()
+            Image(systemName: icon)
+                .foregroundColor(.green)
+        }
+
+        Picker("해석 정책", selection: $policy) {
+            ForEach(InterpretationPolicy.allCases, id: \.self) { p in
+                Text(p.description).tag(p)
+            }
+        }
+    }
+}
+
 // MARK: - Module Edit View
 
 struct ModuleEditView: View {
@@ -177,21 +202,8 @@ struct ModuleEditView: View {
     var body: some View {
         Form {
             Section {
-                TextField("모듈 이름", text: $name)
-                
-                HStack {
-                    Text("아이콘")
-                    Spacer()
-                    Image(systemName: icon)
-                        .foregroundColor(.green)
-                }
-                
-                Picker("해석 정책", selection: $policy) {
-                    ForEach(InterpretationPolicy.allCases, id: \.self) { p in
-                        Text(p.description).tag(p)
-                    }
-                }
-                
+                ModuleDetailsFields(name: $name, icon: icon, policy: $policy)
+
                 Toggle("활성화", isOn: $isActive)
             }
             
@@ -250,20 +262,7 @@ struct ModuleAddView: View {
         NavigationView {
             Form {
                 Section {
-                    TextField("모듈 이름", text: $name)
-                    
-                    HStack {
-                        Text("아이콘")
-                        Spacer()
-                        Image(systemName: icon)
-                            .foregroundColor(.green)
-                    }
-                    
-                    Picker("해석 정책", selection: $policy) {
-                        ForEach(InterpretationPolicy.allCases, id: \.self) { p in
-                            Text(p.description).tag(p)
-                        }
-                    }
+                    ModuleDetailsFields(name: $name, icon: icon, policy: $policy)
                 }
                 
                 Section {
