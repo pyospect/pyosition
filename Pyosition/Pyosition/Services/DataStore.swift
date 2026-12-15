@@ -103,13 +103,23 @@ class DataStore: ObservableObject {
     }
     
     func getWeeklyStatuses(for moduleId: UUID, weekStartDate: Date) -> [DailyStatus] {
-        let calendar = Calendar.current
-        let weekEnd = calendar.date(byAdding: .day, value: 6, to: weekStartDate)!
-        
-        return dailyStatuses.filter { status in
+        Self.weeklyStatuses(in: dailyStatuses, for: moduleId, weekStartDate: weekStartDate, calendar: .current)
+    }
+
+    static func weeklyStatuses(
+        in statuses: [DailyStatus],
+        for moduleId: UUID,
+        weekStartDate: Date,
+        calendar: Calendar
+    ) -> [DailyStatus] {
+        guard let nextWeekStart = calendar.date(byAdding: .day, value: 7, to: weekStartDate) else {
+            return []
+        }
+
+        return statuses.filter { status in
             status.moduleId == moduleId &&
             status.date >= weekStartDate &&
-            status.date <= weekEnd
+            status.date < nextWeekStart
         }.sorted { $0.date < $1.date }
     }
     

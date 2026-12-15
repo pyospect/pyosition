@@ -156,3 +156,13 @@ bin=$(mktemp)
 swiftc Pyosition/Pyosition/Views/RatingScales.swift tests/RatingScalesChecks.swift -o "$bin" && "$bin"
 rm -f "$bin"
 ```
+
+## 주간 집계 회귀 검사
+
+한 주의 마지막 날 기록은 모두 포함하고 다음 주 첫 기록은 제외하는지 확인합니다.
+
+```sh
+bin=$(mktemp)
+swiftc Pyosition/Pyosition/Models/*.swift Pyosition/Pyosition/Services/DataStore.swift tests/WeeklyStatusChecks.swift -o "$bin" && "$bin"
+rm -f "$bin"
+```
